@@ -77,6 +77,12 @@
       "nombre_comun": "Sword Art Online",
       "nombre_mal": "Sword Art Online",
       "puntuacion": 7.23
+    },
+    {
+      "nombre_original": "Luoxiaoheizhuan",
+      "nombre_comun": "The Legend of Hei",
+      "nombre_mal": "Luoxiaoheizhuan",
+      "puntuacion": null
     }
   ]
 }
