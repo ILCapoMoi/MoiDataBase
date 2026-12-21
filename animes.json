@@ -53,6 +53,12 @@
       "nombre_comun": "Vinland Saga",
       "nombre_mal": "Vinland Saga",
       "puntuacion": 8.78
+    },
+    {
+      "nombre_original": "Tengen Toppa Gurren Lagann",
+      "nombre_comun": "Gurren Lagann",
+      "nombre_mal": "Tengen Toppa Gurren Lagann",
+      "puntuacion": 8.65
     }
   ]
 }
