@@ -29,6 +29,12 @@
       "nombre_comun": "Attack on Titan",
       "nombre_mal": "Shingeki no Kyojin",
       "puntuacion": 8.58
+    },
+    {
+      "nombre_original": "Hunter x Hunter",
+      "nombre_comun": "Hunter x Hunter",
+      "nombre_mal": "Hunter x Hunter",
+      "puntuacion": 9.03
     }
   ]
 }
