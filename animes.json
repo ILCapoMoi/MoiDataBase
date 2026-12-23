@@ -214,7 +214,13 @@
       "nombre_original": "Kamisama Hajimemashita",
       "nombre_comun": "Kamisama Kiss",
       "nombre_mal": "Kamisama Hajimemashita",
-      "puntuacion": 8.13
+      "puntuacion": 8.13,
+      "mi_lista": {
+        "estado": "S",
+        "orden": 24,
+        "comentario": "T1 E13",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Burakku Kurobā",
