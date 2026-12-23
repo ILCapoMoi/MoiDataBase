@@ -208,7 +208,13 @@
       "nombre_original": "Chuunibyou demo Koi ga Shitai!",
       "nombre_comun": "Chuunibyou",
       "nombre_mal": "Chuunibyou demo Koi ga Shitai!",
-      "puntuacion": 7.7
+      "puntuacion": 7.7,
+      "mi_lista": {
+        "estado": "C",
+        "orden": 15,
+        "comentario": "",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Ore dake Level Up na Ken",
