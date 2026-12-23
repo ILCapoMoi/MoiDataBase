@@ -112,7 +112,13 @@
       "nombre_original": "Tensei shitara Slime Datta Ken",
       "nombre_comun": "Tensura",
       "nombre_mal": "Tensei shitara Slime Datta Ken",
-      "puntuacion": 8.12
+      "puntuacion": 8.12,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 8,
+        "comentario": "T4 E24",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Spy x Family",
