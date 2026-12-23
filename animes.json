@@ -58,7 +58,13 @@
       "nombre_original": "Mushoku Tensei: Isekai Ittara Honki Dasu",
       "nombre_comun": "Mushoku Tensei",
       "nombre_mal": "Mushoku Tensei: Isekai Ittara Honki Dasu",
-      "puntuacion": 8.3
+      "puntuacion": 8.3,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 11,
+        "comentario": "T3 E14",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Vinland Saga",
