@@ -22,7 +22,13 @@
       "nombre_original": "Kage no Jitsuryokusha ni Naritakute!",
       "nombre_comun": "The Eminence in Shadow",
       "nombre_mal": "Kage no Jitsuryokusha ni Naritakute!",
-      "puntuacion": 8.2
+      "puntuacion": 8.2,
+      "mi_lista": {
+        "estado": "C",
+        "orden": 5,
+        "comentario": "Novela 7",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Kusuriya no Hitorigoto",
