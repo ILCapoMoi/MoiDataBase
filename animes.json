@@ -196,7 +196,13 @@
       "nombre_original": "Burakku Kurobā",
       "nombre_comun": "Black Clover",
       "nombre_mal": "Black Clover",
-      "puntuacion": 8.15
+      "puntuacion": 8.15,
+      "mi_lista": {
+        "estado": "P",
+        "orden": 14,
+        "comentario": "T1 E99",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Chuunibyou demo Koi ga Shitai!",
