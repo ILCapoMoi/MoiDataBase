@@ -178,7 +178,13 @@
       "nombre_original": "Dr. Stone",
       "nombre_comun": "Dr. Stone",
       "nombre_mal": "Dr. Stone",
-      "puntuacion": 8.26
+      "puntuacion": 8.26,
+      "mi_lista": {
+        "estado": "C",
+        "orden": 13,
+        "comentario": "",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Kamisama Hajimemashita",
