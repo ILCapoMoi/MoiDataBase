@@ -16,7 +16,13 @@
       "nombre_original": "Re:Zero kara Hajimeru Isekai Seikatsu",
       "nombre_comun": "Re:Zero",
       "nombre_mal": "Re:Zero kara Hajimeru Isekai Seikatsu",
-      "puntuacion": 8.26
+      "puntuacion": 8.26,
+      "mi_lista": {
+        "estado": "P",
+        "orden": 16,
+        "comentario": "T4 E1",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Kage no Jitsuryokusha ni Naritakute!",
