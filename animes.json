@@ -58,7 +58,13 @@
       "nombre_original": "Kimetsu no Yaiba",
       "nombre_comun": "Demon Slayer",
       "nombre_mal": "Kimetsu no Yaiba",
-      "puntuacion": 8.39
+      "puntuacion": 8.39,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 17,
+        "comentario": "T4 Film 1",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Mushoku Tensei: Isekai Ittara Honki Dasu",
