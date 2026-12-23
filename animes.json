@@ -244,7 +244,13 @@
       "nombre_original": "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi, Yami Healer toshite Tanoshiku Ikiru",
       "nombre_comun": "The Brilliant Healer's New Life in the Shadows",
       "nombre_mal": "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi, Yami Healer toshite Tanoshiku Ikiru",
-      "puntuacion": 6.81
+      "puntuacion": 6.81,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 4,
+        "comentario": "T1 E12",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei - The Animation",
