@@ -4,7 +4,13 @@
       "nombre_original": "Sousou no Frieren",
       "nombre_comun": "Frieren",
       "nombre_mal": "Sousou no Frieren",
-      "puntuacion": 9.24
+      "puntuacion": 9.24,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 3,
+        "comentario": "Manga E134",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Re:Zero kara Hajimeru Isekai Seikatsu",
