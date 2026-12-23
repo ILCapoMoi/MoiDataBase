@@ -352,7 +352,13 @@
       "nombre_original": "Mahouka Koukou no Rettousei",
       "nombre_comun": "The Irregular at Magic High School",
       "nombre_mal": "Mahouka Koukou no Rettousei",
-      "puntuacion": 7.35
+      "puntuacion": 7.35,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 9,
+        "comentario": "T3 E2",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Mashle",
