@@ -220,7 +220,13 @@
       "nombre_original": "Overlord",
       "nombre_comun": "Overlord",
       "nombre_mal": "Overlord",
-      "puntuacion": 7.89
+      "puntuacion": 7.89,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 6,
+        "comentario": "T4 E13",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Tate no Yuusha no Nariagari",
