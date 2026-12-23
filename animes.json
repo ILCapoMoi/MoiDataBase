@@ -256,7 +256,13 @@
       "nombre_original": "Kono Subarashii Sekai ni Shukufuku wo!",
       "nombre_comun": "KonoSuba",
       "nombre_mal": "Kono Subarashii Sekai ni Shukufuku wo!",
-      "puntuacion": 8.08
+      "puntuacion": 8.08,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 20,
+        "comentario": "T3 E13",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Youjo Senki",
