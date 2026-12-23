@@ -358,7 +358,13 @@
       "nombre_original": "Xian Wang de Richang Shenghuo",
       "nombre_comun": "The Daily Life of the Immortal King",
       "nombre_mal": "Xian Wang de Richang Shenghuo",
-      "puntuacion": 7.31
+      "puntuacion": 7.31,
+      "mi_lista": {
+        "estado": "X",
+        "orden": 12,
+        "comentario": "T1 E5",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Mahouka Koukou no Rettousei",
