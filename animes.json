@@ -358,7 +358,13 @@
       "nombre_original": "Isekai Ojisan",
       "nombre_comun": "Uncle from Another World",
       "nombre_mal": "Isekai Ojisan",
-      "puntuacion": 7.74
+      "puntuacion": 7.74,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 21,
+        "comentario": "T1 E13",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Tsuki ga Michibiku Isekai Douchuu",
