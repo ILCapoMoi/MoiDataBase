@@ -322,7 +322,13 @@
       "nombre_original": "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou",
       "nombre_comun": "The Misfit of Demon King Academy",
       "nombre_mal": "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou",
-      "puntuacion": 7.29
+      "puntuacion": 7.29,
+      "mi_lista": {
+        "estado": "X",
+        "orden": 7,
+        "comentario": "T1 E11",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
