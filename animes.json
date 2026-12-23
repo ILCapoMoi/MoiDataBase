@@ -298,7 +298,13 @@
       "nombre_original": "Tate no Yuusha no Nariagari",
       "nombre_comun": "The Rising of the Shield Hero",
       "nombre_mal": "Tate no Yuusha no Nariagari",
-      "puntuacion": 7.89
+      "puntuacion": 7.89,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 22,
+        "comentario": "T4 E12",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Tsue to Tsurugi no Wistoria",
