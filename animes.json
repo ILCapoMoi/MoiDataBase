@@ -124,7 +124,13 @@
       "nombre_original": "Sword Art Online",
       "nombre_comun": "Sword Art Online",
       "nombre_mal": "Sword Art Online",
-      "puntuacion": 7.23
+      "puntuacion": 7.23,
+      "mi_lista": {
+        "estado": "S",
+        "orden": 26,
+        "comentario": "T4 E20",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Hazuze no Joutai Ijou Skill de Saikyou ni Natta Ore ga Subete o Juurin Suru Made",
