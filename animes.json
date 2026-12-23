@@ -154,7 +154,13 @@
       "nombre_original": "Yakusoku no Neverland",
       "nombre_comun": "The Promised Neverland",
       "nombre_mal": "Yakusoku no Neverland",
-      "puntuacion": 8.46
+      "puntuacion": 8.46,
+      "mi_lista": {
+        "estado": "P",
+        "orden": 10,
+        "comentario": "Manga E45",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen",
