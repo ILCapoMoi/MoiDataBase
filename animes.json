@@ -160,7 +160,13 @@
       "nombre_original": "Jujutsu Kaisen",
       "nombre_comun": "Jujutsu Kaisen",
       "nombre_mal": "Jujutsu Kaisen",
-      "puntuacion": 8.48
+      "puntuacion": 8.48,
+      "mi_lista": {
+        "estado": "P",
+        "orden": 19,
+        "comentario": "T3 E3",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "One Punch-Man",
