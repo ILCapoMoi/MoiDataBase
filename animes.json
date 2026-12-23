@@ -106,7 +106,13 @@
       "nombre_original": "Spy x Family",
       "nombre_comun": "Spy x Family",
       "nombre_mal": "Spy x Family",
-      "puntuacion": 8.4
+      "puntuacion": 8.4,
+      "mi_lista": {
+        "estado": "V",
+        "orden": 2,
+        "comentario": "Manga E127.3",
+        "puntuacion_personal": null
+      }
     },
     {
       "nombre_original": "Violet Evergarden",
