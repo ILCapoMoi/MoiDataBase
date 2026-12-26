@@ -8,8 +8,7 @@
       "mi_lista": {
         "estado": "V",
         "orden": 3,
-        "comentario": "Manga E134",
-        "puntuacion_personal": null
+        "comentario": "Manga E134"
       }
     },
     {
@@ -20,8 +19,7 @@
       "mi_lista": {
         "estado": "P",
         "orden": 16,
-        "comentario": "T4 E1",
-        "puntuacion_personal": null
+        "comentario": "T4 E1"
       }
     },
     {
@@ -32,8 +30,7 @@
       "mi_lista": {
         "estado": "C",
         "orden": 5,
-        "comentario": "Novela 7",
-        "puntuacion_personal": null
+        "comentario": "Novela 7"
       }
     },
     {
@@ -44,15 +41,15 @@
       "mi_lista": {
         "estado": "S",
         "orden": 23,
-        "comentario": "T3 E1",
-        "puntuacion_personal": null
+        "comentario": "T3 E1"
       }
     },
     {
       "nombre_original": "Shingeki no Kyojin",
       "nombre_comun": "Attack on Titan",
       "nombre_mal": "Shingeki no Kyojin",
-      "puntuacion": 8.58
+      "puntuacion": 8.58,
+      "mi_lista": null
     },
     {
       "nombre_original": "Hunter x Hunter",
@@ -62,8 +59,7 @@
       "mi_lista": {
         "estado": "S",
         "orden": 25,
-        "comentario": "T1 E15",
-        "puntuacion_personal": null
+        "comentario": "T1 E15"
       }
     },
     {
@@ -74,8 +70,7 @@
       "mi_lista": {
         "estado": "V",
         "orden": 17,
-        "comentario": "T4 Film 1",
-        "puntuacion_personal": null
+        "comentario": "T4 Film 1"
       }
     },
     {
@@ -86,21 +81,22 @@
       "mi_lista": {
         "estado": "V",
         "orden": 11,
-        "comentario": "T3 E14",
-        "puntuacion_personal": null
+        "comentario": "T3 E14"
       }
     },
     {
       "nombre_original": "Vinland Saga",
       "nombre_comun": "Vinland Saga",
       "nombre_mal": "Vinland Saga",
-      "puntuacion": 8.78
+      "puntuacion": 8.78,
+      "mi_lista": null
     },
     {
       "nombre_original": "Tengen Toppa Gurren Lagann",
       "nombre_comun": "Tengen Toppa Gurren Lagann",
       "nombre_mal": "Tengen Toppa Gurren Lagann",
-      "puntuacion": 8.65
+      "puntuacion": 8.65,
+      "mi_lista": null
     },
     {
       "nombre_original": "Hyōken no Majutsushi ga Sekai o Suberu",
@@ -110,15 +106,15 @@
       "mi_lista": {
         "estado": "V",
         "orden": 1,
-        "comentario": "T1 E12",
-        "puntuacion_personal": null
+        "comentario": "T1 E12"
       }
     },
     {
       "nombre_original": "Bocchi the Rock!",
       "nombre_comun": "Bocchi the Rock!",
       "nombre_mal": "Bocchi the Rock!",
-      "puntuacion": 8.72
+      "puntuacion": 8.72,
+      "mi_lista": null
     },
     {
       "nombre_original": "Sword Art Online",
@@ -128,21 +124,22 @@
       "mi_lista": {
         "estado": "S",
         "orden": 26,
-        "comentario": "T4 E20",
-        "puntuacion_personal": null
+        "comentario": "T4 E20"
       }
     },
     {
       "nombre_original": "Hazuze no Joutai Ijou Skill de Saikyou ni Natta Ore ga Subete o Juurin Suru Made",
       "nombre_comun": "Failure Frame",
       "nombre_mal": "Hazuze no Joutai Ijou Skill de Saikyou ni Natta Ore ga Subete o Juurin Suru Made",
-      "puntuacion": 6.46
+      "puntuacion": 6.46,
+      "mi_lista": null
     },
     {
       "nombre_original": "Mob Psycho 100",
       "nombre_comun": "Mob Psycho 100",
       "nombre_mal": "Mob Psycho 100",
-      "puntuacion": 8.49
+      "puntuacion": 8.49,
+      "mi_lista": null
     },
     {
       "nombre_original": "Tensei shitara Slime Datta Ken",
@@ -152,8 +149,7 @@
       "mi_lista": {
         "estado": "V",
         "orden": 8,
-        "comentario": "T4 E24",
-        "puntuacion_personal": null
+        "comentario": "T4 E24"
       }
     },
     {
@@ -164,15 +160,15 @@
       "mi_lista": {
         "estado": "V",
         "orden": 2,
-        "comentario": "Manga E127.3",
-        "puntuacion_personal": null
+        "comentario": "Manga E127.3"
       }
     },
     {
       "nombre_original": "Violet Evergarden",
       "nombre_comun": "Violet Evergarden",
       "nombre_mal": "Violet Evergarden",
-      "puntuacion": 8.7
+      "puntuacion": 8.7,
+      "mi_lista": null
     },
     {
       "nombre_original": "Jujutsu Kaisen",
@@ -182,15 +178,15 @@
       "mi_lista": {
         "estado": "P",
         "orden": 19,
-        "comentario": "T3 E3",
-        "puntuacion_personal": null
+        "comentario": "T3 E3"
       }
     },
     {
       "nombre_original": "One Punch-Man",
       "nombre_comun": "One Punch-Man",
       "nombre_mal": "One Punch Man",
-      "puntuacion": 8.47
+      "puntuacion": 8.47,
+      "mi_lista": null
     },
     {
       "nombre_original": "Yakusoku no Neverland",
@@ -200,15 +196,15 @@
       "mi_lista": {
         "estado": "P",
         "orden": 10,
-        "comentario": "Manga E45",
-        "puntuacion_personal": null
+        "comentario": "Manga E45"
       }
     },
     {
       "nombre_original": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen",
       "nombre_comun": "Kaguya-sama: Love is War",
       "nombre_mal": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen",
-      "puntuacion": 8.4
+      "puntuacion": 8.4,
+      "mi_lista": null
     },
     {
       "nombre_original": "Dr. Stone",
@@ -218,8 +214,7 @@
       "mi_lista": {
         "estado": "C",
         "orden": 13,
-        "comentario": "",
-        "puntuacion_personal": null
+        "comentario": ""
       }
     },
     {
@@ -230,8 +225,7 @@
       "mi_lista": {
         "estado": "S",
         "orden": 24,
-        "comentario": "T1 E13",
-        "puntuacion_personal": null
+        "comentario": "T1 E13"
       }
     },
     {
@@ -242,8 +236,7 @@
       "mi_lista": {
         "estado": "P",
         "orden": 14,
-        "comentario": "T1 E99",
-        "puntuacion_personal": null
+        "comentario": "T1 E99"
       }
     },
     {
@@ -254,8 +247,7 @@
       "mi_lista": {
         "estado": "C",
         "orden": 15,
-        "comentario": "",
-        "puntuacion_personal": null
+        "comentario": ""
       }
     },
     {
@@ -266,15 +258,15 @@
       "mi_lista": {
         "estado": "C",
         "orden": 18,
-        "comentario": "",
-        "puntuacion_personal": null
+        "comentario": ""
       }
     },
     {
       "nombre_original": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to Su",
       "nombre_comun": "Shangri-La Frontier",
       "nombre_mal": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",
-      "puntuacion": 8.1
+      "puntuacion": 8.1,
+      "mi_lista": null
     },
     {
       "nombre_original": "Kono Subarashii Sekai ni Shukufuku wo!",
@@ -284,27 +276,29 @@
       "mi_lista": {
         "estado": "V",
         "orden": 20,
-        "comentario": "T3 E13",
-        "puntuacion_personal": null
+        "comentario": "T3 E13"
       }
     },
     {
       "nombre_original": "Youjo Senki",
       "nombre_comun": "The Saga of Tanya the Evil",
       "nombre_mal": "Youjo Senki",
-      "puntuacion": 7.96
+      "puntuacion": 7.96,
+      "mi_lista": null
     },
     {
       "nombre_original": "Hagane no Renkinjutsushi: Fullmetal Alchemist",
       "nombre_comun": "Fullmetal Alchemist: Brotherhood",
       "nombre_mal": "Fullmetal Alchemist: Brotherhood",
-      "puntuacion": 9.11
+      "puntuacion": 9.11,
+      "mi_lista": null
     },
     {
       "nombre_original": "Noragami",
       "nombre_comun": "Noragami",
       "nombre_mal": "Noragami",
-      "puntuacion": 7.94
+      "puntuacion": 7.94,
+      "mi_lista": null
     },
     {
       "nombre_original": "Overlord",
@@ -314,8 +308,7 @@
       "mi_lista": {
         "estado": "V",
         "orden": 6,
-        "comentario": "T4 E13",
-        "puntuacion_personal": null
+        "comentario": "T4 E13"
       }
     },
     {
@@ -326,27 +319,29 @@
       "mi_lista": {
         "estado": "V",
         "orden": 22,
-        "comentario": "T4 E12",
-        "puntuacion_personal": null
+        "comentario": "T4 E12"
       }
     },
     {
       "nombre_original": "Tsue to Tsurugi no Wistoria",
       "nombre_comun": "Wistoria: Wand and Sword",
       "nombre_mal": "Tsue to Tsurugi no Wistoria",
-      "puntuacion": 7.85
+      "puntuacion": 7.85,
+      "mi_lista": null
     },
     {
       "nombre_original": "Boku no Hero Academia",
       "nombre_comun": "My Hero Academia",
       "nombre_mal": "Boku no Hero Academia",
-      "puntuacion": 7.82
+      "puntuacion": 7.82,
+      "mi_lista": null
     },
     {
       "nombre_original": "Jibaku Shounen Hanako-kun",
       "nombre_comun": "Toilet-Bound Hanako-kun",
       "nombre_mal": "Jibaku Shounen Hanako-kun",
-      "puntuacion": 7.82
+      "puntuacion": 7.82,
+      "mi_lista": null
     },
     {
       "nombre_original": "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi, Yami Healer toshite Tanoshiku Ikiru",
@@ -356,33 +351,36 @@
       "mi_lista": {
         "estado": "V",
         "orden": 4,
-        "comentario": "T1 E12",
-        "puntuacion_personal": null
+        "comentario": "T1 E12"
       }
     },
     {
       "nombre_original": "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei - The Animation",
       "nombre_comun": "Danganronpa: The Animation",
       "nombre_mal": "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei - The Animation",
-      "puntuacion": 7.19
+      "puntuacion": 7.19,
+      "mi_lista": null
     },
     {
       "nombre_original": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
       "nombre_comun": "Classroom of the Elite",
       "nombre_mal": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
-      "puntuacion": 7.81
+      "puntuacion": 7.81,
+      "mi_lista": null
     },
     {
       "nombre_original": "Kenja no Mago",
       "nombre_comun": "Wise Man's Grandchild",
       "nombre_mal": "Kenja no Mago",
-      "puntuacion": 6.61
+      "puntuacion": 6.61,
+      "mi_lista": null
     },
     {
       "nombre_original": "Fate/stay night",
       "nombre_comun": "Fate/stay night",
       "nombre_mal": "Fate/stay night",
-      "puntuacion": 7.27
+      "puntuacion": 7.27,
+      "mi_lista": null
     },
     {
       "nombre_original": "Isekai Ojisan",
@@ -392,33 +390,36 @@
       "mi_lista": {
         "estado": "V",
         "orden": 21,
-        "comentario": "T1 E13",
-        "puntuacion_personal": null
+        "comentario": "T1 E13"
       }
     },
     {
       "nombre_original": "Tsuki ga Michibiku Isekai Douchuu",
       "nombre_comun": "Tsukimichi: Moonlit Fantasy",
       "nombre_mal": "Tsuki ga Michibiku Isekai Douchuu",
-      "puntuacion": 7.71
+      "puntuacion": 7.71,
+      "mi_lista": null
     },
     {
       "nombre_original": "Tensei Kizoku no Isekai Bōroku Roku",
       "nombre_comun": "The Aristocrat's Otherworldly Adventure",
       "nombre_mal": "Tensei Kizoku no Isekai Bouken Roku: Jichou wo Shiranai Kamigami no Shito",
-      "puntuacion": 6.67
+      "puntuacion": 6.67,
+      "mi_lista": null
     },
     {
       "nombre_original": "Saikyou Onmyouji no Isekai Tenseiki",
       "nombre_comun": "The Reincarnation of the Strongest Exorcist in Another World",
       "nombre_mal": "Saikyou Onmyouji no Isekai Tenseiki",
-      "puntuacion": 7.08
+      "puntuacion": 7.08,
+      "mi_lista": null
     },
     {
       "nombre_original": "Death March kara Hajimaru Isekai Kyusoukyoku",
       "nombre_comun": "Death March to the Parallel World Rhapsody",
       "nombre_mal": "Death March kara Hajimaru Isekai Kyusoukyoku",
-      "puntuacion": 6.42
+      "puntuacion": 6.42,
+      "mi_lista": null
     },
     {
       "nombre_original": "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou",
@@ -428,15 +429,15 @@
       "mi_lista": {
         "estado": "X",
         "orden": 7,
-        "comentario": "T1 E11",
-        "puntuacion_personal": null
+        "comentario": "T1 E11"
       }
     },
     {
       "nombre_original": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
       "nombre_comun": "The World's Finest Assassin",
       "nombre_mal": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
-      "puntuacion": 7.3
+      "puntuacion": 7.3,
+      "mi_lista": null
     },
     {
       "nombre_original": "Xian Wang de Richang Shenghuo",
@@ -446,8 +447,7 @@
       "mi_lista": {
         "estado": "X",
         "orden": 12,
-        "comentario": "T1 E5",
-        "puntuacion_personal": null
+        "comentario": "T1 E5"
       }
     },
     {
@@ -458,219 +458,253 @@
       "mi_lista": {
         "estado": "V",
         "orden": 9,
-        "comentario": "T3 E2",
-        "puntuacion_personal": null
+        "comentario": "T3 E2"
       }
     },
     {
       "nombre_original": "Mashle",
       "nombre_comun": "Magic and Muscles",
       "nombre_mal": "Mashle",
-      "puntuacion": 7.6
+      "puntuacion": 7.6,
+      "mi_lista": null
     },
     {
       "nombre_original": "Hai to Gensou no Grimgar",
       "nombre_comun": "Grimgar of Fantasy and Ash",
       "nombre_mal": "Hai to Gensou no Grimgar",
-      "puntuacion": 7.66
+      "puntuacion": 7.66,
+      "mi_lista": null
     },
     {
       "nombre_original": "Darling in the FranXX",
       "nombre_comun": "Darling in the FranXX",
       "nombre_mal": "Darling in the FranXX",
-      "puntuacion": 7.21
+      "puntuacion": 7.21,
+      "mi_lista": null
     },
     {
       "nombre_original": "Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen",
       "nombre_comun": "Villainess Level 99",
       "nombre_mal": "Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen",
-      "puntuacion": 7.14
+      "puntuacion": 7.14,
+      "mi_lista": null
     },
     {
       "nombre_original": "Sokushi Cheat ga Saikyou Sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga",
       "nombre_comun": "My Instant Death Ability Is So Overpowered",
       "nombre_mal": "Sokushi Cheat ga Saikyou Sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",
-      "puntuacion": 6.35
+      "puntuacion": 6.35,
+      "mi_lista": null
     },
     {
       "nombre_original": "Shijou Saikyou no Daimaou, Murabito A ni Tensei suru",
       "nombre_comun": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
       "nombre_mal": "Shijou Saikyou no Daimaou, Murabito A ni Tensei suru",
-      "puntuacion": 6.28
+      "puntuacion": 6.28,
+      "mi_lista": null
     },
     {
       "nombre_original": "Shikkakumon no Saikyou Kenja",
       "nombre_comun": "The Strongest Sage with the Weakest Crest",
       "nombre_mal": "Shikkakumon no Saikyou Kenja",
-      "puntuacion": 6.22
+      "puntuacion": 6.22,
+      "mi_lista": null
     },
     {
       "nombre_original": "One Piece",
       "nombre_comun": "One Piece",
       "nombre_mal": "One Piece",
-      "puntuacion": 8.72
+      "puntuacion": 8.72,
+      "mi_lista": null
     },
     {
       "nombre_original": "JoJo no Kimyou na Bouken",
       "nombre_comun": "JoJo's Bizarre Adventure",
       "nombre_mal": "JoJo no Kimyou na Bouken (TV)",
-      "puntuacion": 7.87
+      "puntuacion": 7.87,
+      "mi_lista": null
     },
     {
       "nombre_original": "Berserk",
       "nombre_comun": "Berserk",
       "nombre_mal": "Kenpuu Denki Berserk",
-      "puntuacion": 8.62
+      "puntuacion": 8.62,
+      "mi_lista": null
     },
     {
       "nombre_original": "Dororo",
       "nombre_comun": "Dororo",
       "nombre_mal": "Dororo",
-      "puntuacion": 8.26
+      "puntuacion": 8.26,
+      "mi_lista": null
     },
     {
       "nombre_original": "Shikanoko Nokonoko Koshitantan",
       "nombre_comun": "My Deer Friend Nokotan",
       "nombre_mal": "Shikanoko Nokonoko Koshitantan",
-      "puntuacion": 6.92
+      "puntuacion": 6.92,
+      "mi_lista": null
     },
     {
       "nombre_original": "Kaoru Hana wa Rin to Saku",
       "nombre_comun": "The Fragrant Flower Blooms with Dignity",
       "nombre_mal": "Kaoru Hana wa Rin to Saku",
-      "puntuacion": 8.44
+      "puntuacion": 8.44,
+      "mi_lista": null
     },
     {
       "nombre_original": "Tongari Boushi no Atelier",
       "nombre_comun": "Witch Hat Atelier",
       "nombre_mal": "Tongari Boushi no Atelier",
-      "puntuacion": 8.46
+      "puntuacion": 8.46,
+      "mi_lista": null
     },
     {
       "nombre_original": "Koori no Jouheki",
       "nombre_comun": "Rompiendo el hielo",
       "nombre_mal": "Koori no Jouheki",
-      "puntuacion": 8.25
+      "puntuacion": 8.25,
+      "mi_lista": null
     },
     {
       "nombre_original": "Kijin Gentoushou",
       "nombre_comun": "Kijin Gentoshou",
       "nombre_mal": "Kijin Gentoushou",
-      "puntuacion": 7.27
+      "puntuacion": 7.27,
+      "mi_lista": null
     },
     {
       "nombre_original": "Fumetsu no Anata e",
       "nombre_comun": "To Your Eternity",
       "nombre_mal": "Fumetsu no Anata e",
-      "puntuacion": 8.35
+      "puntuacion": 8.35,
+      "mi_lista": null
     },
     {
       "nombre_original": "Gintama",
       "nombre_comun": "Gintama",
       "nombre_mal": "Gintama",
-      "puntuacion": 8.93
+      "puntuacion": 8.93,
+      "mi_lista": null
     },
     {
       "nombre_original": "Tengoku Daimakyou",
       "nombre_comun": "Heavenly Delusion",
       "nombre_mal": "Tengoku Daimakyou",
-      "puntuacion": 8.2
+      "puntuacion": 8.2,
+      "mi_lista": null
     },
     {
       "nombre_original": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu",
       "nombre_comun": "The witch of the Lake",
       "nombre_mal": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu",
-      "puntuacion": 7.94
+      "puntuacion": 7.94,
+      "mi_lista": null
     },
     {
       "nombre_original": "Yuushakei ni Shosu: Choubatsu Yuusha 9004-goshintai Hanzai-kibou",
       "nombre_comun": "Sentenced to Be a Hero",
       "nombre_mal": "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
-      "puntuacion": 8.11
+      "puntuacion": 8.11,
+      "mi_lista": null
     },
     {
       "nombre_original": "Saiki Kusuo no Ψ-nan",
       "nombre_comun": "The Disastrous Life of Saiki K.",
       "nombre_mal": "Saiki Kusuo no Ψ-nan",
-      "puntuacion": 8.41
+      "puntuacion": 8.41,
+      "mi_lista": null
     },
     {
       "nombre_original": "Yasei no Last Boss ga Arawareta!",
       "nombre_comun": "A Wild Last Boss Appeared!",
       "nombre_mal": "Yasei no Last Boss ga Arawareta!",
-      "puntuacion": 7.47
+      "puntuacion": 7.47,
+      "mi_lista": null
     },
     {
       "nombre_original": "Ousama Ranking",
       "nombre_comun": "Ranking of Kings",
       "nombre_mal": "Ousama Ranking",
-      "puntuacion": 8.48
+      "puntuacion": 8.48,
+      "mi_lista": null
     },
     {
       "nombre_original": "Toujima Tanzaburou wa Kamen Rider ni Naritai",
       "nombre_comun": "Tojima Wants to Be a Kamen Rider",
       "nombre_mal": "Toujima Tanzaburou wa Kamen Rider ni Naritai",
-      "puntuacion": 7.74
+      "puntuacion": 7.74,
+      "mi_lista": null
     },
     {
       "nombre_original": "Jiisan Baasan Wakagaeru",
       "nombre_comun": "Grandpa and Grandma Turn Young Again",
       "nombre_mal": "Jiisan Baasan Wakagaeru",
-      "puntuacion": 7.45
+      "puntuacion": 7.45,
+      "mi_lista": null
     },
     {
       "nombre_original": "Steins;Gate",
       "nombre_comun": "Steins;Gate",
       "nombre_mal": "Steins;Gate",
-      "puntuacion": 9.07
+      "puntuacion": 9.07,
+      "mi_lista": null
     },
     {
       "nombre_original": "Gnosia",
       "nombre_comun": "Gnosia",
       "nombre_mal": "Gnosia",
-      "puntuacion": 7.81
+      "puntuacion": 7.81,
+      "mi_lista": null
     },
     {
       "nombre_original": "Kingdom",
       "nombre_comun": "Kingdom",
       "nombre_mal": "Kingdom",
-      "puntuacion": 7.86
+      "puntuacion": 7.86,
+      "mi_lista": null
     },
     {
       "nombre_original": "Golden Kamuy",
       "nombre_comun": "Golden Kamuy",
       "nombre_mal": "Golden Kamuy",
-      "puntuacion": 7.89
+      "puntuacion": 7.89,
+      "mi_lista": null
     },
     {
       "nombre_original": "Grand Blue",
       "nombre_comun": "Grand Blue",
       "nombre_mal": "Grand Blue",
-      "puntuacion": 8.45
+      "puntuacion": 8.45,
+      "mi_lista": null
     },
     {
       "nombre_original": "Code Geass: Hangyaku no Lelouch",
       "nombre_comun": "Code Geass",
       "nombre_mal": "Code Geass: Hangyaku no Lelouch",
-      "puntuacion": 8.71
+      "puntuacion": 8.71,
+      "mi_lista": null
     },
     {
       "nombre_original": "86",
       "nombre_comun": "86: Eighty-Six",
       "nombre_mal": "86",
-      "puntuacion": 8.36
+      "puntuacion": 8.36,
+      "mi_lista": null
     },
     {
       "nombre_original": "Wotaku ni Koi wa Muzukashii",
       "nombre_comun": "Wotakoi",
       "nombre_mal": "Wotaku ni Koi wa Muzukashii",
-      "puntuacion": 7.91
+      "puntuacion": 7.91,
+      "mi_lista": null
     },
     {
       "nombre_original": "Chiyu Maho no Machigatta Tsukai-kata",
       "nombre_comun": "The Wrong Way to Use Healing Magic",
       "nombre_mal": "Chiyu Maho no Machigatta Tsukai-kata",
-      "puntuacion": 7.52
+      "puntuacion": 7.52,
+      "mi_lista": null
     },
     {
       "nombre_original": "Kobayashi-san Chi no Maid Dragon",
