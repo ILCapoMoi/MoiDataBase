@@ -1,3 +1,15 @@
 {
-  "usuarios": {}
+  "usuarios": {
+    "719822623898599435": {
+      "animes": [
+        {
+          "nombre_original": "Sousou no Frieren",
+          "puntuacion": "10+",
+          "top": 1,
+          "rec": true,
+          "warn": null
+        }
+      ]
+    }
+  }
 }
