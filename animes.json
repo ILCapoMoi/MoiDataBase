@@ -501,11 +501,7 @@
       "nombre_comun": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
       "nombre_mal": "Shijou Saikyou no Daimaou, Murabito A ni Tensei suru",
       "puntuacion": 6.28,
-      "mi_lista": {
-        "estado": "C",
-        "orden": 28,
-        "comentario": ""
-      }
+      "mi_lista": null
     },
     {
       "nombre_original": "One Piece",
@@ -729,11 +725,7 @@
       "nombre_comun": "The Strongest Sage with the Weakest Crest",
       "nombre_mal": "Shikkaku Mon no Saikyou Kenja",
       "puntuacion": 6.22,
-      "mi_lista": {
-        "estado": "P",
-        "orden": 27,
-        "comentario": "67test"
-      }
+      "mi_lista": null
     }
   ]
 }
