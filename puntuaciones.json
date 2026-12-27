@@ -85,6 +85,13 @@
           "top": null,
           "rec": false,
           "warn": "w2"
+        },
+        {
+          "nombre_original": "Kimetsu no Yaiba",
+          "puntuacion": 8.4,
+          "top": null,
+          "rec": false,
+          "warn": null
         }
       ]
     }
