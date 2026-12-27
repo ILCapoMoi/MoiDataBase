@@ -78,6 +78,13 @@
           "top": null,
           "rec": true,
           "warn": null
+        },
+        {
+          "nombre_original": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+          "puntuacion": 8.45,
+          "top": null,
+          "rec": false,
+          "warn": "w2"
         }
       ]
     }
