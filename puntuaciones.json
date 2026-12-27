@@ -29,6 +29,13 @@
           "top": 3,
           "rec": true,
           "warn": null
+        },
+        {
+          "nombre_original": "Dr. Stone",
+          "puntuacion": 9.9,
+          "top": null,
+          "rec": true,
+          "warn": null
         }
       ]
     }
