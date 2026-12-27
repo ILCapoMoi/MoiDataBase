@@ -62,7 +62,7 @@
           "nombre_original": "Sword Art Online",
           "puntuacion": 9.6,
           "top": 5,
-          "rec": false,
+          "rec": true,
           "warn": "w1"
         }
       ]
