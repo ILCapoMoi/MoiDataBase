@@ -71,6 +71,13 @@
           "top": null,
           "rec": false,
           "warn": "w1"
+        },
+        {
+          "nombre_original": "Chuunibyou demo Koi ga Shitai!",
+          "puntuacion": 8.5,
+          "top": null,
+          "rec": true,
+          "warn": null
         }
       ]
     }
