@@ -33,8 +33,15 @@
         {
           "nombre_original": "Dr. Stone",
           "puntuacion": 9.9,
-          "top": 6,
+          "top": 7,
           "rec": true,
+          "warn": null
+        },
+        {
+          "nombre_original": "Tensei shitara Slime Datta Ken",
+          "puntuacion": 9.9,
+          "top": 6,
+          "rec": false,
           "warn": null
         }
       ]
