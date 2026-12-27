@@ -725,11 +725,7 @@
       "nombre_comun": "The Strongest Sage with the Weakest Crest",
       "nombre_mal": "Shikkaku Mon no Saikyou Kenja",
       "puntuacion": 6.22,
-      "mi_lista": {
-        "estado": "P",
-        "orden": 27,
-        "comentario": "test 67"
-      }
+      "mi_lista": null
     }
   ]
 }
