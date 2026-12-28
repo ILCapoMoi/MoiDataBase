@@ -733,6 +733,13 @@
       "nombre_mal": "Death Note",
       "puntuacion": 8.62,
       "mi_lista": null
+    },
+    {
+      "nombre_original": "Seitokai ni mo Ana wa Aru!",
+      "nombre_comun": "There's a Hole in the Student Council!",
+      "nombre_mal": "NO_ENCONTRADO",
+      "puntuacion": null,
+      "mi_lista": null
     }
   ]
 }
