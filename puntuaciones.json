@@ -171,6 +171,17 @@
           "warn": null
         }
       ]
+    },
+    "753995677608050808": {
+      "animes": [
+        {
+          "nombre_original": "Sousou no Frieren",
+          "puntuacion": 10.0,
+          "top": 1,
+          "rec": false,
+          "warn": null
+        }
+      ]
     }
   }
 }
