@@ -1,1 +1,162 @@
-
+{
+  "719822623898599435": {
+    "animes": [
+      {
+        "nombre_original": "Hyōken no Majutsushi ga Sekai o Suberu",
+        "estado": "V",
+        "orden": 1,
+        "comentario": "T1 E12"
+      },
+      {
+        "nombre_original": "Spy x Family",
+        "estado": "V",
+        "orden": 2,
+        "comentario": "Manga E127.3"
+      },
+      {
+        "nombre_original": "Sousou no Frieren",
+        "estado": "V",
+        "orden": 3,
+        "comentario": "Manga E134"
+      },
+      {
+        "nombre_original": "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi, Yami Healer toshite Tanoshiku Ikiru",
+        "estado": "V",
+        "orden": 4,
+        "comentario": "T1 E12"
+      },
+      {
+        "nombre_original": "Kage no Jitsuryokusha ni Naritakute!",
+        "estado": "C",
+        "orden": 5,
+        "comentario": "Novela 7"
+      },
+      {
+        "nombre_original": "Overlord",
+        "estado": "V",
+        "orden": 6,
+        "comentario": "T4 E13"
+      },
+      {
+        "nombre_original": "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou",
+        "estado": "X",
+        "orden": 7,
+        "comentario": "T1 E11"
+      },
+      {
+        "nombre_original": "Tensei shitara Slime Datta Ken",
+        "estado": "V",
+        "orden": 8,
+        "comentario": "T4 E24"
+      },
+      {
+        "nombre_original": "Mahouka Koukou no Rettousei",
+        "estado": "V",
+        "orden": 9,
+        "comentario": "T3 E2"
+      },
+      {
+        "nombre_original": "Yakusoku no Neverland",
+        "estado": "P",
+        "orden": 10,
+        "comentario": "Manga E45"
+      },
+      {
+        "nombre_original": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+        "estado": "V",
+        "orden": 11,
+        "comentario": "T3 E14"
+      },
+      {
+        "nombre_original": "Xian Wang de Richang Shenghuo",
+        "estado": "X",
+        "orden": 12,
+        "comentario": "T1 E5"
+      },
+      {
+        "nombre_original": "Dr. Stone",
+        "estado": "C",
+        "orden": 13,
+        "comentario": ""
+      },
+      {
+        "nombre_original": "Burakku Kurobā",
+        "estado": "P",
+        "orden": 14,
+        "comentario": "T1 E99"
+      },
+      {
+        "nombre_original": "Chuunibyou demo Koi ga Shitai!",
+        "estado": "C",
+        "orden": 15,
+        "comentario": ""
+      },
+      {
+        "nombre_original": "Re:Zero kara Hajimeru Isekai Seikatsu",
+        "estado": "P",
+        "orden": 16,
+        "comentario": "T4 E1"
+      },
+      {
+        "nombre_original": "Kimetsu no Yaiba",
+        "estado": "V",
+        "orden": 17,
+        "comentario": "T4 Film 1"
+      },
+      {
+        "nombre_original": "Ore dake Level Up na Ken",
+        "estado": "C",
+        "orden": 18,
+        "comentario": ""
+      },
+      {
+        "nombre_original": "Jujutsu Kaisen",
+        "estado": "P",
+        "orden": 19,
+        "comentario": "T3 E3"
+      },
+      {
+        "nombre_original": "Kono Subarashii Sekai ni Shukufuku wo!",
+        "estado": "V",
+        "orden": 20,
+        "comentario": "T3 E13"
+      },
+      {
+        "nombre_original": "Isekai Ojisan",
+        "estado": "V",
+        "orden": 21,
+        "comentario": "T1 E13"
+      },
+      {
+        "nombre_original": "Tate no Yuusha no Nariagari",
+        "estado": "V",
+        "orden": 22,
+        "comentario": "T4 E12"
+      },
+      {
+        "nombre_original": "Kusuriya no Hitorigoto",
+        "estado": "S",
+        "orden": 23,
+        "comentario": "T3 E1"
+      },
+      {
+        "nombre_original": "Kamisama Hajimemashita",
+        "estado": "S",
+        "orden": 24,
+        "comentario": "T1 E13"
+      },
+      {
+        "nombre_original": "Hunter x Hunter",
+        "estado": "S",
+        "orden": 25,
+        "comentario": "T1 E15"
+      },
+      {
+        "nombre_original": "Sword Art Online",
+        "estado": "S",
+        "orden": 26,
+        "comentario": "T4 E22"
+      }
+    ]
+  }
+}
