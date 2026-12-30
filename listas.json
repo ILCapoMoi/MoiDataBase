@@ -160,7 +160,14 @@
     ]
   },
   "1031678147042754570": {
-    "animes": []
+    "animes": [
+      {
+        "nombre_original": "Spy x Family",
+        "estado": "V",
+        "orden": 1,
+        "comentario": "Manga E113 🤬"
+      }
+    ]
   },
   "1408493424507748574": {
     "animes": []
